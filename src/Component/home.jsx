@@ -95,7 +95,7 @@ export default function HomePage() {
               <ArrowIcon />
             </a>
             <a
-              href="https://github.com/professor-nick18/portfolio"
+              href="https://github.com/professor-nick18?tab=repositories"
               className="group inline-flex items-center gap-2 rounded-full border-2 border-red-600 px-7 py-3.5 text-base font-semibold text-red-600 transition-colors hover:bg-red-600 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-600"
             >
               Projects
