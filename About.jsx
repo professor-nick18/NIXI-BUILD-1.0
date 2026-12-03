@@ -105,16 +105,18 @@ export default function AboutPage() {
 
         {/* Goal */}
         <section
-          className="anim-rise relative mt-8 rounded-3xl bg-red-600 p-8 text-white md:p-12"
+          className="anim-rise group relative mt-8 rounded-3xl border-2 border-gray-200 bg-white p-8 transition-colors duration-200 hover:border-red-600"
           style={{ animationDelay: "1.05s" }}
         >
-          <h2 className="text-3xl font-extrabold tracking-tight">My Goal</h2>
-          <p className="mt-4 max-w-3xl text-xl leading-relaxed">
+          <h2 className="text-2xl font-extrabold tracking-tight text-black">
+            My Goal
+          </h2>
+          <p className="mt-3 max-w-3xl text-lg text-gray-700">
             My goal is to grow into a skilled Software Engineer who builds
             meaningful technology, contributes to innovative teams, and creates
             products that make a real difference.
           </p>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-red-50">
+          <p className="mt-4 max-w-3xl text-lg text-gray-700">
             I'm always open to interesting projects, collaborations,
             internships, and opportunities to work with ambitious people.
           </p>
